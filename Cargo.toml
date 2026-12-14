@@ -1,6 +1,6 @@
 [package]
 name = "ago"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Functions to convert seconds into human-readable 'time ago' strings."
 license = "AGPL-3.0-or-later"
